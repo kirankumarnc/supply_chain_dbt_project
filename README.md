@@ -27,7 +27,7 @@ The pipeline covers three core datasets:
 | Tool | Purpose |
 |---|---|
 | **Snowflake** | Cloud data warehouse |
-| **dbt Cloud** | Data transformation and documentation |
+| **dbt core** | Data transformation and documentation |
 | **AWS S3** | Source file storage |
 | **GitHub** | Version control and collaboration |
 
